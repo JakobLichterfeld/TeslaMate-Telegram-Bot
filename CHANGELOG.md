@@ -13,6 +13,7 @@
 - build(deps): bump python from 3.14 to 3.15 for docker builds and ci (#152)
 - build(deps-dev): bump pytest from 9.1.1 to 9.2.0 (#153)
 - build(deps): bump the actions-deps group with 4 updates (#154)
+- build(deps): bump the actions-deps group with 3 updates (#156)
 
 ### Bug Fixes
 
