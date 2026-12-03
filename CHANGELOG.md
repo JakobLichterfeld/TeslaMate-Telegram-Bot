@@ -1,8 +1,6 @@
 # Changelog
 
-## [Unreleased]
-
-### New Features
+## [1.1.2] - 2026-12-03
 
 ### Enhancements
 
@@ -16,8 +14,6 @@
 - build(deps): bump the actions-deps group with 3 updates (#156)
 - build(deps-dev): bump pylint from 4.1.3 to 4.1.4 (#158)
 - build(nix): build with nixpkgs 26.11
-
-### Bug Fixes
 
 ## [1.1.1] - 2026-10-26
 
@@ -526,7 +522,7 @@ fix: Subscription to teslamate_topic_update_version added
 
 - Initial release with proof of concept, see #1
 
-[Unreleased]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.1...HEAD
+[1.1.2]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.0.0...v1.0.1
