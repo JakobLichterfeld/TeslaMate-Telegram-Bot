@@ -15,6 +15,7 @@
 - build(deps): bump the actions-deps group with 4 updates (#154)
 - build(deps): bump the actions-deps group with 3 updates (#156)
 - build(deps-dev): bump pylint from 4.1.3 to 4.1.4 (#158)
+- build(nix): build with nixpkgs 26.11
 
 ### Bug Fixes
 

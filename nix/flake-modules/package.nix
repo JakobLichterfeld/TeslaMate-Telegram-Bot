@@ -33,6 +33,14 @@
           python-telegram-bot
         ];
 
+        # pyproject.toml pins exact versions for pip and Docker builds. In Nix,
+        # nixpkgs decides the versions, so drop the pins here instead of letting
+        # pythonRuntimeDepsCheck enforce ones that don't apply.
+        pythonRelaxDeps = [
+          "paho-mqtt"
+          "python-telegram-bot"
+        ];
+
         # This environment variable tells setuptools-scm to use the version
         # we've determined from the flake's context, rather than trying
         # to discover it from git history, which is not available in the sandbox.
