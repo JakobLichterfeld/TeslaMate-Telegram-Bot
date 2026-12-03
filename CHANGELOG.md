@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### New Features
+
+### Enhancements
+
+#### Build, CI, internal
+
+### Bug Fixes
+
 ## [1.1.2] - 2026-12-03
 
 ### Enhancements
@@ -522,6 +532,7 @@ fix: Subscription to teslamate_topic_update_version added
 
 - Initial release with proof of concept, see #1
 
+[Unreleased]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.2...HEAD
 [1.1.2]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/JakobLichterfeld/TeslaMate_Telegram_Bot/compare/v1.0.1...v1.1.0
